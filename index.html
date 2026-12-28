@@ -1812,7 +1812,7 @@
           </div>
           <h1>Dennis K. <span>Muriithi</span></h1>
           <div class="type-line">
-            <span class="type-prefix">&gt;_</span>
+            <span class="type-prefix"></span>
             <span id="typedText">Statistician</span><span class="cursor"></span>
           </div>
           <p class="hero-summary">
@@ -1854,7 +1854,14 @@
               <img src="assets/profile.jpg" alt="Portrait of Prof. Dennis K. Muriithi"
                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
               <div class="portrait-fallback">
-                <div class="monogram">DKM</div>
+                <div class="monogram">
+  <img
+    src="assets/profile.jpg"
+    alt="Dennis K. Muriithi"
+    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+  >
+  <span class="monogram-fallback">DKM</span>
+</div>
                 <div style="font-family:var(--font-mono);font-size:12px;color:var(--ink-soft);">
                   Prof. Dennis K. Muriithi, PhD.                </div>
               </div>
@@ -1878,7 +1885,7 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2.2">
               <path d="M3 17l6-6 4 4 8-8" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
-            <span>XAI · R Shiny · Python</span>
+            <span>XAI | R Shiny | Python</span>
           </div>
         </div>
       </div>
@@ -2857,7 +2864,7 @@
     backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
     // ---------- Typing effect ----------
-    const roles = ['Statistician', 'Data Scientist', 'Explainable AI Researcher', 'Associate Professor'];
+    const roles = ['Statistician', 'Data Scientist', 'Researcher', 'Associate Professor'];
     const typedEl = document.getElementById('typedText');
     let rIdx = 0, cIdx = 0, del = false;
     typedEl.textContent = '';
